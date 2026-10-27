@@ -38,4 +38,10 @@ ASSERT와 PANIC은 둘 다 커널을 멈추지만,
     - 예: lazy loading의 aux (load_segment가 malloc → lazy_load_segment가 사용 → 누가 free?)
 
 ## 관련 PR
-- #154
+- [#154 feat: Frame 구현](https://github.com/donghwanoh97/w09-10-pintos-vm-team/pull/154)
+
+## 관련 이슈
+- [#149 SPT 설계 및 구현](https://github.com/donghwanoh97/w09-10-pintos-vm-team/issues/149)
+- [#150 프레임 및 폴트 핸들러 설계 및 구현](https://github.com/donghwanoh97/w09-10-pintos-vm-team/issues/150)
+- [#65 bad-read](https://github.com/donghwanoh97/w09-10-pintos-vm-team/issues/65): spt_find_page의 ASSERT(va)로 커널 패닉 → 규칙 1번(사용자 입력에 ASSERT 금지)의 계기
+- [#74 pt-bad-addr](https://github.com/donghwanoh97/w09-10-pintos-vm-team/issues/74): 잘못된 주소 접근 시 false → page_fault에서 exit(-1)
