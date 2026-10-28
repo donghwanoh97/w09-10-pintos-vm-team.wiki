@@ -68,6 +68,26 @@ make clean을 하면 결과 파일도 지워짐. main.txt는 지워지지 않음
 
     - main 대비 회귀: 없음 (test-status.sh --diff)
 
+# 4. 회귀가 나오면: 그 테스트만 자세히 보기
+
+    ../../../scripts/dbg-test.sh tests/vm/lazy-anon
+
+- 기대(.ck) / 실제 출력 / 차이를 한 화면에 보여 줌
+- 값을 확인하고 싶으면 코드에 [dbg]로 시작하는 printf를 넣고 다시 실행
+  예: printf ("[dbg] fault addr=%p write=%d\n", addr, write);
+- [dbg] 줄은 테스트 출력과 순서대로 섞여서 나옴
+- 다 보면 지우기: ../../../scripts/dbg-test.sh --check  ("없음"이 나와야 함)
+
+printf 없이 보고 싶으면 (gdb 필요: sudo apt-get install -y gdb)
+
+    ../../../scripts/gdb-trace.sh tests/vm/lazy-anon
+
+- fault 핸들러, claim, 시스템 콜 등의 호출과 인자를 자동으로 찍음
+- 추적할 함수는 scripts/trace/vm.gdb에 한 줄씩 추가
+
+실제 사용 예: [실제 사용 예: [Troubleshooting] TS-001 pt-write-code2](https://github.com/donghwanoh97/w09-10-pintos-vm-team/wiki/%5BTS%5D-001-pt-write-code2 )
+
+
 # 자주 나는 문제
 
 **"test-status.sh: No such file or directory"**
@@ -92,22 +112,3 @@ make clean을 하면 결과 파일도 지워짐. main.txt는 지워지지 않음
 **결과가 예전 그대로임**
 - 원인: 결과 파일이 남아 있어서 다시 안 돌림
 - 해결: make clean 후 다시
-
-# 4. 회귀가 나오면: 그 테스트만 자세히 보기
-
-    ../../../scripts/dbg-test.sh tests/vm/lazy-anon
-
-- 기대(.ck) / 실제 출력 / 차이를 한 화면에 보여 줌
-- 값을 확인하고 싶으면 코드에 [dbg]로 시작하는 printf를 넣고 다시 실행
-  예: printf ("[dbg] fault addr=%p write=%d\n", addr, write);
-- [dbg] 줄은 테스트 출력과 순서대로 섞여서 나옴
-- 다 보면 지우기: ../../../scripts/dbg-test.sh --check  ("없음"이 나와야 함)
-
-printf 없이 보고 싶으면 (gdb 필요: sudo apt-get install -y gdb)
-
-    ../../../scripts/gdb-trace.sh tests/vm/lazy-anon
-
-- fault 핸들러, claim, 시스템 콜 등의 호출과 인자를 자동으로 찍음
-- 추적할 함수는 scripts/trace/vm.gdb에 한 줄씩 추가
-
-실제 사용 예: [Troubleshooting] TS-001 pt-write-code2
