@@ -1,4 +1,6 @@
-상태: 제안 (10/28 리뷰에서 합의 예정)
+상태: 제안 (
+<img width="2000" height="1375" alt="image" src="https://github.com/user-attachments/assets/367808b7-98ba-4548-b897-d0ff96052339" />
+10/28 리뷰에서 합의 예정)
 
 ![실패 처리와 자원 해제 규칙](이미지 주소)
 
