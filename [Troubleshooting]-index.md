@@ -15,11 +15,7 @@ TS-001 | pt-write-code2 | #77 | @onekindalpha | 원인 파악 | (반영 후) | 1
 
 # 목록
 
-| 번호 | 테스트 | 이슈 | 담당 | 상태 | 해결 PR | 단계 |
-|---|---|---|---|---|---|---|
-| [[TS-001](https://github.com/donghwanoh97/w09-10-pintos-vm-team/wiki/Wiki-ts-001-pt-write-code2)](링크) | pt-write-code2 | #77 | @onekindalpha | 원인 파악 | (반영 후) | 10/28 lazy·stack·보호 |
-
-상태: 조사 중 / 원인 파악 / 해결
+| [TS-001](https://github.com/donghwanoh97/w09-10-pintos-vm-team/wiki/Wiki-ts-001-pt-write-code2) | pt-write-code2 | #77 | @onekindalpha | 원인 파악 | (반영 후) | 10/28 lazy·stack·보호 |
 
 # Report 템플릿
     상태: 조사 중 / 원인 파악 / 해결
