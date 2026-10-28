@@ -27,10 +27,22 @@ read(handle, (void *) test_main, 1) 후에도 프로세스가 살아남음
 - [코드] threads/start.S: CR0에 PE, PG만 켬. CR0_WP는 threads/loader.S에 정의만 있음
 - [코드] readelf -lW tests/vm/pt-write-code2: 코드 세그먼트 권한 R E → load_segment가 writable=false로 예약
 
-## 해결 (방향)
-read처럼 커널이 사용자 버퍼에 쓰는 시스템 콜은 입구에서 버퍼 페이지의 writable을 확인하고, 아니면 exit(-1) (userprog/syscall.c)
-- 위키 [Guide] 실패 처리와 자원 해제 규칙 1-1: 사용자가 만든 실패는 입구에서 exit
-- write는 커널이 버퍼를 읽기만 하므로 검사하지 않음
+## 해결
+1. 디버그 로그로 버퍼 페이지의 writable 값을 찍어서, 읽기 전용(writable=0)인데도 커널 쓰기가 통과하는 걸 확인함
+2. userprog/syscall.c의 SYS_READ에서 check_buffer 바로 아래에, 버퍼 주소로 SPT에서 page를 찾아 writable이 false면 sys_exit(-1) 하는 검사를 넣음
+
+       check_buffer(buffer, size);
+       #ifdef VM
+       struct page *bp = spt_find_page (&thread_current ()->spt, buffer);
+       if (bp != NULL && !bp->writable)
+           sys_exit(-1);
+       #endif
+
+   - check_buffer 뒤에 둔 이유: 주소가 NULL이거나 커널 영역이면 check_buffer가 먼저 걸러 줌
+   - fd 0(키보드) 분기보다 앞에 둬서 키보드 입력 경로도 같이 막힘
+   - #ifdef VM: SPT는 VM 빌드에만 있어서 userprog 빌드가 깨지지 않게 함
+3. 확인용 디버그 출력을 지우고(dbg-test.sh --check) 다시 실행 → pt-write-code2 PASS
+4. 남은 점: 지금은 버퍼의 첫 페이지만 확인함. 여러 페이지에 걸친 버퍼는 페이지마다 확인하도록 확장 예정 (PR #159 남은 작업)
 <img width="300" height="31" alt="스크린샷 2026-10-29 오전 4 04 19" src="https://github.com/user-attachments/assets/2d756845-92cc-45b6-834f-794db988cf04" />
 
 ## 배운 것
