@@ -1,4 +1,4 @@
-<img width="1117" height="2000" alt="image" src="https://github.com/user-attachments/assets/8a8712dc-3095-482d-9101-906970c784a9" />
+<img width="5000" height="1000" alt="image" src="https://github.com/user-attachments/assets/8a8712dc-3095-482d-9101-906970c784a9" />
 
 상태: 제안 (10/28 리뷰에서 합의 예정)
 
