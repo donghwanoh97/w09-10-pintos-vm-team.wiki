@@ -31,6 +31,7 @@ read(handle, (void *) test_main, 1) 후에도 프로세스가 살아남음
 read처럼 커널이 사용자 버퍼에 쓰는 시스템 콜은 입구에서 버퍼 페이지의 writable을 확인하고, 아니면 exit(-1) (userprog/syscall.c)
 - 위키 [Guide] 실패 처리와 자원 해제 규칙 1-1: 사용자가 만든 실패는 입구에서 exit
 - write는 커널이 버퍼를 읽기만 하므로 검사하지 않음
+<img width="300" height="31" alt="스크린샷 2026-10-29 오전 4 04 19" src="https://github.com/user-attachments/assets/2d756845-92cc-45b6-834f-794db988cf04" />
 
 ## 배운 것
 - 사용자 모드 쓰기(pt-write-code)는 하드웨어가 막지만, 커널 모드 쓰기는 막지 않음 → 커널이 대신 쓰는 경로는 소프트웨어로 검사해야 함
