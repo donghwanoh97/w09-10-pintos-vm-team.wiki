@@ -1,3 +1,6 @@
+
+<img width="2000" height="1117" alt="image" src="https://github.com/user-attachments/assets/8a8712dc-3095-482d-9101-906970c784a9" />
+
 상태: 제안 (10/28 리뷰에서 합의 예정)
 
 **1. [실패 처리 기준]**
