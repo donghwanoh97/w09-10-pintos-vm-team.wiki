@@ -85,7 +85,7 @@ printf 없이 보고 싶으면 (gdb 필요: sudo apt-get install -y gdb)
 - fault 핸들러, claim, 시스템 콜 등의 호출과 인자를 자동으로 찍음
 - 추적할 함수는 scripts/trace/vm.gdb에 한 줄씩 추가
 
-실제 사용 예: [실제 사용 예: [Troubleshooting] TS-001 pt-write-code2](https://github.com/donghwanoh97/w09-10-pintos-vm-team/wiki/%5BTS%5D-001-pt-write-code2 )
+실제 사용 예: [Troubleshooting] TS-001 pt-write-code2](https://github.com/donghwanoh97/w09-10-pintos-vm-team/wiki/%5BTS%5D-001-pt-write-code2 )
 
 
 # 자주 나는 문제
