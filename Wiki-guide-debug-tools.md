@@ -8,6 +8,29 @@
 
 모두 pintos/vm/build 에서 실행함.
 
+# 0. 스크립트 받기
+스크립트는 저장소 맨 위 scripts/ 폴더에 있음.
+
+    scripts/test-status.sh
+    scripts/dbg-test.sh
+    scripts/gdb-trace.sh
+    scripts/trace/vm.gdb
+
+도구 PR이 main에 머지된 뒤 (평소처럼 main 받기)
+
+    git switch main
+    git pull team main
+
+머지 전에 미리 쓰고 싶으면 (내 브랜치는 그대로 두고 scripts 폴더만 가져옴)
+
+    git fetch team eungi/debug-tools
+    git checkout team/eungi/debug-tools -- scripts/
+
+- 리모트 이름이 team이 아니면 git remote -v로 팀 저장소 이름을 확인해서 바꿀 것
+- 실행 권한이 없다고 나오면: chmod +x scripts/*.sh
+- 위 방법으로 가져온 scripts/는 내 브랜치에서 "새 파일"로 보임. 내 PR에 섞이지 않게 커밋하지 말 것 (main 머지 후에는 저절로 정리됨)
+- 확인: 저장소 맨 위에서 ls scripts 했을 때 위 파일들이 보이면 됨
+
 # 1. test-status.sh: 단계별 요약 + 회귀 확인
 
     make check
