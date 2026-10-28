@@ -35,12 +35,12 @@ TS-001 | pt-write-code2 | #이슈번호 | @담당 | 해결 | #PR번호 | 10/28 l
 
 번호는 TS-001부터 순서대로. 제목은 "TS-번호 테스트 이름: 증상 한 줄"
 
-# 목록
+<head></head><h1 dir="ltr" style="caret-color: rgb(255, 255, 255); color: rgb(255, 255, 255); font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-line: none; text-decoration-thickness: auto; text-decoration-style: solid;">목록</h1><div dir="ltr" style="caret-color: rgb(255, 255, 255); color: rgb(255, 255, 255); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-line: none; text-decoration-thickness: auto; text-decoration-style: solid;">
+번호 | 테스트 | 이슈 | 담당 | 상태 | 해결 PR | 단계
+-- | -- | -- | -- | -- | -- | --
+TS-001 | pt-write-code2 | #77 | @onekindalpha | 원인 파악 | (반영 후) | 10/28 lazy·stack·보호
 
-| 번호 | 테스트 | 이슈 | 담당 | 상태 | 해결 PR | 단계 |
-|---|---|---|---|---|---|---|
-| [[TS-001](https://claude.ai/cowork/%EB%A7%81%ED%81%AC)](링크) | pt-write-code2 | #이슈번호 | @담당 | 해결 | #PR번호 | 10/28 lazy·stack·보호 |
-
+</div>
 상태: 조사 중 / 원인 파악 / 해결
 
 # Report 템플릿
