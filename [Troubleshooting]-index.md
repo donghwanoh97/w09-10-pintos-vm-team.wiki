@@ -1,7 +1,7 @@
 <head></head><p style="caret-color: rgb(255, 255, 255); color: rgb(255, 255, 255); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-line: none; text-decoration-thickness: auto; text-decoration-style: solid;">테스트가 실패했고 원인 파악에 시간이 걸린 문제를 Report로 남기는 곳. 짧게 끝나는 건 테스트 이슈 댓글(3줄)로만 남기고, 여기에는 올리지 않음.</p><h1 style="caret-color: rgb(255, 255, 255); color: rgb(255, 255, 255); font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-line: none; text-decoration-thickness: auto; text-decoration-style: solid;">쓰는 법</h1><ol style="caret-color: rgb(255, 255, 255); color: rgb(255, 255, 255); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-line: none; text-decoration-thickness: auto; text-decoration-style: solid;"><li>테스트 이슈에 담당자(Assignees)를 지정함 → Report의 "담당"</li><li>해결하면 [Troubleshooting] TS-번호 페이지를 아래 템플릿으로 만듦</li><li>이 목록 표에 한 줄 추가</li><li>테스트 이슈에 Report 링크를 댓글로 남기고, 해결 PR에서 Closes #이슈번호</li></ol><p style="caret-color: rgb(255, 255, 255); color: rgb(255, 255, 255); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-line: none; text-decoration-thickness: auto; text-decoration-style: solid;">번호는 TS-001부터 순서대로. 제목은 "TS-번호 테스트 이름: 증상 한 줄"</p><h1 style="caret-color: rgb(255, 255, 255); color: rgb(255, 255, 255); font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-line: none; text-decoration-thickness: auto; text-decoration-style: solid;">목록</h1>
 번호 | 테스트 | 이슈 | 담당 | 상태 | 해결 PR | 단계
 -- | -- | -- | -- | -- | -- | --
-TS-001 | pt-write-code2 | #이슈번호 | @담당 | 해결 | #PR번호 | 10/28 lazy·stack·보호
+TS-001 | pt-write-code2 | #77 | @onekindalpha | 원인 파악 | (반영 후) | 10/28 lazy·stack·보호
 
 <p style="caret-color: rgb(255, 255, 255); color: rgb(255, 255, 255); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-line: none; text-decoration-thickness: auto; text-decoration-style: solid;">상태: 조사 중 / 원인 파악 / 해결</p><h1 style="caret-color: rgb(255, 255, 255); color: rgb(255, 255, 255); font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-line: none; text-decoration-thickness: auto; text-decoration-style: solid;">Report 템플릿</h1><pre style="caret-color: rgb(255, 255, 255); color: rgb(255, 255, 255); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-line: none; text-decoration-thickness: auto; text-decoration-style: solid;"><code>상태: 조사 중 / 원인 파악 / 해결
 테스트: tests/...
@@ -35,11 +35,11 @@ TS-001 | pt-write-code2 | #이슈번호 | @담당 | 해결 | #PR번호 | 10/28 l
 
 번호는 TS-001부터 순서대로. 제목은 "TS-번호 테스트 이름: 증상 한 줄"
 
-<head></head>
-번호 | 테스트 | 이슈 | 담당 | 상태 | 해결 PR | 단계
--- | -- | -- | -- | -- | -- | --
-TS-001 | pt-write-code2 | #77 | @onekindalpha | 원인 파악 | (반영 후) | 10/28 lazy·stack·보호
+# 목록
 
+| 번호 | 테스트 | 이슈 | 담당 | 상태 | 해결 PR | 단계 |
+|---|---|---|---|---|---|---|
+| [[TS-001](https://claude.ai/cowork/%EB%A7%81%ED%81%AC)](링크) | pt-write-code2 | #77 | @onekindalpha | 원인 파악 | (반영 후) | 10/28 lazy·stack·보호 |
 
 상태: 조사 중 / 원인 파악 / 해결
 
